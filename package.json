@@ -1,0 +1,35 @@
+{
+  "name": "weather_cli",
+  "version": "1.0.0",
+  "description": "CLI for weather",
+  "main": "weather.js",
+  "browser": "index.js",
+  "bin": {
+    "weather": "./weather.js"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node weather.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "weather",
+    "cli"
+  ],
+  "author": "Igor Zh",
+  "license": "ISC",
+  "homepage": "https://lpcms.fun",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "bugs": {
+    "url": "https://lpcms.fun",
+    "email": "igor.zhabskiy@gmail.com"
+  },
+  "dependencies": {
+    "axios": "^1.13.2",
+    "chalk": "^5.6.2",
+    "dedent-js": "^1.0.1"
+  }
+}
